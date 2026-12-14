@@ -51,7 +51,7 @@ Introducción a la búsqueda en anchura: la cola permite procesar posiciones por
 
 | N.º | Ejercicio | Objetivo |
 |---|---|---|
-| 07 | [Camino mínimo en un laberinto](./07-camino-minimo-laberinto) | Encontrar la menor cantidad de movimientos desde una posición inicial hasta la esquina inferior derecha. |
-| 08 | [Propagación en una matriz](./08-propagacion-en-matriz) | Calcular el tiempo necesario para alcanzar las celdas pendientes desde varios focos simultáneos. |
+| 07 | [Camino mínimo en un laberinto](./07-camino-minimo-en-laberinto) | Encontrar la menor cantidad de movimientos desde una posición inicial hasta la esquina inferior derecha. |
+| 08 | [Propagación en una matriz](./08-propagacion-en-una-matriz) | Calcular el tiempo necesario para alcanzar las celdas pendientes desde varios focos simultáneos. |
 
 ⬅️ [Volver al índice principal](..)
