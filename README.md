@@ -1,11 +1,20 @@
-# 📚 El-repo-de-Algoritmia
+# 📚 El repo de Algoritmia
 
-Este repositorio reúne ejercicios e implementaciones de las principales estructuras de datos estudiadas en el curso. 🚀
+**Algoritmia y Estructura de Datos (1INF27) · PUCP · C++**
 
-## 💡 Recomendación de estudio
+Aquí encontrarás más de 60 ejercicios resueltos ordenados de menor a mayor dificultad. 
+No están para memorizarlos: los enunciados de los exámenes cambian, pero las ideas detrás y la lógica se repiten.
 
-Mi recomendación para abordar este curso es **comprender primero la teoría**. Una vez asimilados los conceptos, practica con ejercicios sencillos e incrementa gradualmente la dificultad. <br>
-Algoritmia no es un curso para mecanizar soluciones, sino para desarrollar la capacidad de analizar problemas, diseñar algoritmos y visualizar distintas formas de resolverlos.
+## 🧠 Recomendación de estudio
+
+Mi recomendación para abordar este curso es **comprender primero la teoría**. Una vez asimilados los conceptos, practica con ejercicios sencillos e incrementa gradualmente la dificultad.
+
+## 💡 ¿Cómo usar cada ejercicio?
+
+1. Lee el enunciado y resuelve un ejemplo a mano.
+2. Intenta programarlo durante 30 minutos **sin ver la solución**.
+3. Si te bloqueas, mira solo la parte que te falta y **compréndela**.
+4. Al día siguiente, vuelve a hacerlo desde cero.
 
 ## 📖 Temario
 
@@ -36,8 +45,14 @@ git pull
 
 ## 🛠️ ¿Cómo abrir un proyecto?
 
-Abre `CLion` y selecciona `Open Project`. El IDE reconocerá el `CMakeLists.txt` y generará los archivos necesarios para compilar y ejecutar el programa.
+Cada ejercicio es un proyecto independiente. En `CLion`, selecciona `Open` y elige
+**la carpeta del ejercicio**, no la del repositorio completo. 
+Por ejemplo: `05-cola/06-invertir-cola`. <br>
+El IDE reconocerá el `CMakeLists.txt` y generará los archivos necesarios para compilar y ejecutar el programa.
 
 ## 📕 Libros recomendados
 
 1. *Data Structures and Algorithm Analysis in C++* - Mark Allen Weiss
+   
+---
+⭐ ¿Te sirvió este repositorio? Déjale una estrella y compártelo con tus amigos.
