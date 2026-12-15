@@ -1,18 +1,16 @@
 # 💪 Fuerza Bruta
 
-Resolver un problema **probando todas las posibilidades** hasta encontrar la solución. 🔎
-
-> 💪 Generar → Verificar → Comparar
+Resolver un problema **probando todas las posibilidades** hasta encontrar la solución.
 
 ## 🎯 Objetivos
 
 Al finalizar estos ejercicios deberías poder:
 
-- 🔍 identificar cuáles son los candidatos de un problema y cuántos hay
-- 🔢 generar todas las combinaciones sin omitir ni repetir ninguna
-- ✅ separar la pregunta "¿es válido?" de "¿es mejor?"
-- ⏱️ justificar la complejidad a partir de la cantidad de candidatos
-- ⚠️ reconocer cuándo hay demasiados datos para usar esta estrategia
+- Identificar cuáles son los candidatos de un problema y cuántos hay
+- Generar todas las combinaciones sin omitir ni repetir ninguna
+- Separar la pregunta "¿es válido?" de "¿es mejor?"
+- Justificar la complejidad a partir de la cantidad de candidatos
+- Reconocer cuándo hay demasiados datos para usar esta estrategia
 
 ## 🗺️ Ruta de aprendizaje
 
@@ -38,13 +36,6 @@ Resuelve primero el ejercicio y luego intenta la evaluación **sin ayuda**, para
 | 30 | 1 073 741 824 |
 
 Cada elemento adicional **duplica** la cantidad de subconjuntos. Por eso los ejercicios usan pocos datos.
-
-## 💪 ¡A practicar!
-
-Antes de programar, **escribe a mano** los candidatos de un ejemplo pequeño. Si puedes enumerarlos en orden, ya tienes la mitad del algoritmo. ✍️
-
-> [NOTA]
-> En esta sección no se utiliza recursión: todas las soluciones son iterativas.
 
 ## ➡️ Siguiente tema
 
