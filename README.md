@@ -1,4 +1,4 @@
-# 📚 El repo de Algoritmia
+# 📚 El repo de Algoritmia y Estructuras de Datos
 
 **Algoritmia y Estructura de Datos (1INF27) · PUCP · C++**
 
