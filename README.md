@@ -34,7 +34,7 @@ Mi recomendación para abordar este curso es **comprender primero la teoría**. 
 Usa el cmd de Windows, o bash si estás en Linux o macOS, y ejecuta:
 
 ```bash
-git clone https://github.com/diestrah/El-repo-de-Algoritmia.git
+git clone https://github.com/diestrah/Algoritmia-y-Estructura-de-Datos.git
 ```
 
 Para traer las actualizaciones del repositorio, ejecuta dentro de él:
