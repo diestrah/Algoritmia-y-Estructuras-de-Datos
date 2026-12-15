@@ -20,7 +20,7 @@ Al finalizar este nivel deberías poder:
 |---|-----------|-----------------|--------|---------|-----------------|
 | 1 | [🌡️ Registro de temperaturas](01-registro-de-temperaturas) | Índice como parámetro que avanza | O(n) | O(n) | Teoría del curso |
 | 2 | [🔤 Palabra palíndroma](02-palabra-palindroma) | Dos índices que convergen | O(n) | O(n) | Teoría del curso |
-| 3 | [🗄️ Inventario de estantes](03-inventario-de-estantes) | Recorrer una matriz con una sola función recursiva | O(N · M) | O(N · M) | Base de los siguientes; Lab 2: 2021-2 (P2) |
+| 3 | [🗄️ Inventario de estantes](03-inventario-de-estantes) | Recorrer una matriz con una sola función recursiva | O(N · M) | O(N · M) | Base de los siguientes; Lab 1: 2024-2 (P2) |
 | 4 | [🛢️ Nivelar tanques](04-nivelar-tanques) | Trabajo a la ida y a la vuelta en un solo recorrido | O(N · M) | O(N · M) | Lab 1: 2024-2 (P2) |
 
 ## ➡️ Siguiente nivel

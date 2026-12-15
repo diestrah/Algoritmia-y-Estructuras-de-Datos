@@ -18,20 +18,20 @@ Algunos ejercicios incluyen versiones adicionales, descritas en su propio README
 
 Introducción al orden FIFO y al uso de una cola para mantener elementos pendientes de procesar.
 
-| N.º | Ejercicio | Objetivo |
-|---|---|---|
-| 01 | [Generar números binarios](./01-generar-numeros-binarios) | Generar las primeras `n` representaciones binarias utilizando una cola de enteros. |
+| N.º | Ejercicio | Objetivo | Relacionado con |
+|---|---|---|---|
+| 01 | [Generar números binarios](./01-generar-numeros-binarios) | Generar las primeras `n` representaciones binarias utilizando una cola de enteros. | Examen 1: 2026-1 (P4) |
 
 ### 🟡 Rotación, planificación y procesamiento
 
 Aplicaciones que requieren rotar elementos, distribuir turnos, administrar prioridades y conservar candidatos en orden de llegada.
 
-| N.º | Ejercicio | Objetivo |
-|---|---|---|
-| 02 | [Problema de Josephus](./02-problema-de-josephus) | Simular la eliminación circular de participantes hasta encontrar al sobreviviente. |
-| 03 | [Atención con prioridades y cuotas](./03-cola-con-prioridad) | Organizar pacientes en tres colas y atenderlos por ciclos con cuotas de 3, 2 y 1. |
-| 04 | [Planificación Round Robin](./04-planificacion-round-robin) | Repartir tiempo entre tareas y reencolar las que todavía tengan trabajo pendiente. |
-| 05 | [Primer carácter no repetido](./05-primer-caracter-no-repetido) | Identificar el primer carácter no repetido después de cada ingreso, utilizando una cola y un arreglo de frecuencias. |
+| N.º | Ejercicio | Objetivo | Relacionado con |
+|---|---|---|---|
+| 02 | [Problema de Josephus](./02-problema-de-josephus) | Simular la eliminación circular de participantes hasta encontrar al sobreviviente. | Base de Examen 2: 2024-1 (P3b) |
+| 03 | [Atención con prioridades y cuotas](./03-cola-con-prioridad) | Organizar pacientes en tres colas y atenderlos por ciclos con cuotas de 3, 2 y 1. | Base de Lab 2: 2024-1 (P1); Lab 3: 2025-2 (P1); Examen 1: 2025-2 (P5); Examen 2: 2026-1 (P1) |
+| 04 | [Planificación Round Robin](./04-planificacion-round-robin) | Repartir tiempo entre tareas y reencolar las que todavía tengan trabajo pendiente. | Base de Examen 1: 2024-2 (P2b); Lab 3: 2025-2 (P1) |
+| 05 | [Primer carácter no repetido](./05-primer-caracter-no-repetido) | Identificar el primer carácter no repetido después de cada ingreso, utilizando una cola y un arreglo de frecuencias. | Ejercicio de práctica |
 
 > El ejercicio 05 incluye dos versiones: una conserva el candidato actual en una variable y otra utiliza `cima` para consultar el frente de la cola sin retirarlo.
 
@@ -39,9 +39,9 @@ Aplicaciones que requieren rotar elementos, distribuir turnos, administrar prior
 
 Uso de las llamadas recursivas para reorganizar una cola sin crear estructuras auxiliares explícitas.
 
-| N.º | Ejercicio | Objetivo |
-|---|---|---|
-| 06 | [Invertir cola](./06-invertir-cola) | Invertir el orden de los elementos mediante recursión, sin pilas ni colas adicionales. |
+| N.º | Ejercicio | Objetivo | Relacionado con |
+|---|---|---|---|
+| 06 | [Invertir cola](./06-invertir-cola) | Invertir el orden de los elementos mediante recursión, sin pilas ni colas adicionales. | Examen 2: 2025-2 (P5) |
 
 
 
@@ -49,9 +49,9 @@ Uso de las llamadas recursivas para reorganizar una cola sin crear estructuras a
 
 Introducción a la búsqueda en anchura: la cola permite procesar posiciones por distancia o por tiempo de llegada.
 
-| N.º | Ejercicio | Objetivo |
-|---|---|---|
-| 07 | [Camino mínimo en un laberinto](./07-camino-minimo-en-laberinto) | Encontrar la menor cantidad de movimientos desde una posición inicial hasta la esquina inferior derecha. |
-| 08 | [Propagación en una matriz](./08-propagacion-en-una-matriz) | Calcular el tiempo necesario para alcanzar las celdas pendientes desde varios focos simultáneos. |
+| N.º | Ejercicio | Objetivo | Relacionado con |
+|---|---|---|---|
+| 07 | [Camino mínimo en un laberinto](./07-camino-minimo-en-laberinto) | Encontrar la menor cantidad de movimientos desde una posición inicial hasta la esquina inferior derecha. | Base de Examen 1: 2024-2 (P3a) |
+| 08 | [Propagación en una matriz](./08-propagacion-en-una-matriz) | Calcular el tiempo necesario para alcanzar las celdas pendientes desde varios focos simultáneos. | Ejercicio de práctica |
 
 ⬅️ [Volver al índice principal](..)
