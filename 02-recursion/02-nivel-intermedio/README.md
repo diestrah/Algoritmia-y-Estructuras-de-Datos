@@ -1,8 +1,6 @@
 # 🟡 Nivel intermedio
 
-Este nivel refuerza los conceptos fundamentales de **recursión** mediante su aplicación sobre **arreglos**. 📚
-
-Además, introduce la diferencia entre funciones recursivas que **realizan una acción** y funciones recursivas que **retornan un valor**.
+Este nivel lleva la **recursión** a **arreglos** y **matrices**: el problema ya no se achica dividiendo un número, sino avanzando índices.
 
 > 🔁 Un índice que avanza + un caso base que lo detiene.
 
@@ -10,22 +8,20 @@ Además, introduce la diferencia entre funciones recursivas que **realizan una a
 
 Al finalizar este nivel deberías poder:
 
-- 🔍 identificar qué parámetros son necesarios para recorrer un arreglo mediante recursión
-- 🛑 definir correctamente el caso base al trabajar con arreglos
-- 👉 utilizar índices para controlar el avance de las llamadas recursivas
-- ⚖️ diferenciar entre funciones recursivas que realizan una acción y funciones que retornan un valor
+- Decidir qué índices necesita cada llamada para saber dónde está
+- Usar dos índices que se acercan desde los extremos
+- Recorrer una matriz completa **sin bucles**, cambiando de fila en el caso adecuado
+- Aprovechar la fase de **ida** para calcular y la de **vuelta** para usar lo calculado
+- Justificar por qué un recorrido recursivo de una matriz usa O(N · M) de pila
 
 ## 📚 Ejercicios
 
-| # | Ejercicio | Tipo |
-|---|-----------|------|
-| 1 | [⬆️ Imprimir los elementos de un array en orden ascendente](01-imprimir-array-ascendentemente) | Acción |
-| 2 | [⬇️ Imprimir los elementos de un array en orden descendente](02-imprimir-array-descendentemente) | Acción |
-| 3 | [➕ Sumar los elementos de un array](03-sumar-array-recursivo) | Retorna valor |
-| 4 | [🔝 Buscar el mayor valor de un array](04-buscar-maximo-en-array) | Acción |
-| 5 | [🏆 Retornar el mayor valor de un array](05-retornar-maximo-de-un-array) | Retorna valor |
-| 6 | [🪞 Verificar si una palabra es palíndroma](06-verificar-palindromo) | Retorna valor |
-
+| # | Ejercicio | Habilidad nueva | Tiempo | Espacio | Relacionado con |
+|---|-----------|-----------------|--------|---------|-----------------|
+| 1 | [🌡️ Registro de temperaturas](01-registro-de-temperaturas) | Índice como parámetro que avanza | O(n) | O(n) | Teoría del curso |
+| 2 | [🔤 Palabra palíndroma](02-palabra-palindroma) | Dos índices que convergen | O(n) | O(n) | Teoría del curso |
+| 3 | [🗄️ Inventario de estantes](03-inventario-de-estantes) | Recorrer una matriz con una sola función recursiva | O(N · M) | O(N · M) | Base de los siguientes; Lab 2: 2021-2 (P2) |
+| 4 | [🛢️ Nivelar tanques](04-nivelar-tanques) | Trabajo a la ida y a la vuelta en un solo recorrido | O(N · M) | O(N · M) | Lab 1: 2024-2 (P2) |
 
 ## ➡️ Siguiente nivel
 
